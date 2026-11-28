@@ -1,2 +1,2 @@
-fsd-mini-project2
+python-mini-project2
 
